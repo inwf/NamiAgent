@@ -1,3 +1,5 @@
+> 本仓库基于原仓库 [NamiGPT](https://github.com/aa1143/NamiGPT)，用于个人学习与实践，并根据个人电脑的运行环境进行了适配调整。
+
 <div align="center">
 
 <img src="assets/logo.png" alt="NamiAgent logo" width="120">
